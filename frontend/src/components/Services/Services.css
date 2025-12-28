@@ -1,0 +1,136 @@
+.services {
+  width: 100%;
+  min-height: 100vh;
+  padding: 60px 10%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+/* Title Section */
+.service-title {
+  text-align: center;
+  margin-bottom: 50px;
+  position: relative;
+}
+
+.service-title h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+ 
+  letter-spacing: 2px;
+  position: relative;
+  z-index: 2;
+}
+
+.service-title img {
+  width: 120px;
+  margin-top: 10px;
+}
+
+/* Services Container */
+.services-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 40px;
+  width: 100%;
+  justify-items: center;
+  margin-bottom: 80px;
+
+}
+
+/* Individual Service Card */
+.services-format {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 30px 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.services-format:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Service Content */
+.services-format h3 {
+  font-size: 1.5rem;
+  color: #007bff;
+  margin-bottom: 10px;
+}
+
+.services-format h2 {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.services-format p {
+  font-size: 0.95rem;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* Read More Button */
+.services-readmore {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #007bff;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  
+}
+
+.services-readmore img {
+  width: 18px;
+  transition: transform 0.3s ease;
+}
+
+.services-readmore:hover img {
+  transform: translateX(5px);
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .service-title h1 {
+    font-size: 2rem;
+  }
+
+  .services-format {
+    padding: 25px 20px;
+  }
+
+  .services-format h3 {
+    font-size: 1.3rem;
+  }
+
+  .services-format h2 {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .services {
+    padding: 40px 6%;
+  }
+
+  .service-title h1 {
+    font-size: 1.8rem;
+  }
+
+  .services-format {
+    padding: 20px 15px;
+  }
+
+  .services-format p {
+    font-size: 0.9rem;
+  }
+}

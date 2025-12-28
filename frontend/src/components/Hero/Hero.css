@@ -1,0 +1,110 @@
+
+.hero {
+  width: 100%;
+  min-height: 20vh;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 120px 20px 60px; 
+}
+
+.hero img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #00bcd4;
+  box-shadow: 0 0 20px rgba(0, 188, 212, 0.4);
+  margin-bottom: 30px;
+}
+
+.hero h1 {
+  font-size: 80px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  line-height: 1.3;
+}
+
+.hero h1 span {
+  color: #00bcd4;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  max-width: 600px;
+  color: #b0b0b0;
+  margin-bottom: 40px;
+}
+
+.hero-action {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.hero-connect {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(267deg, #DA7c25, #b923e1);
+  padding: 12px 26px;
+  border-radius: 25px;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.hero-connect:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(0, 188, 212, 0.5);
+}
+
+ /*Resume button inside connect */
+.hero-resume {
+  margin-left: 20px;
+  padding: 10px 20px;
+  background: transparent;
+  border: 2px solid white;
+  border-radius: 25px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.hero-resume:hover {
+  background: white;
+  color: #0d1117;
+}
+/*
+ Responsive Design */
+@media (max-width: 768px) {
+  .hero {
+    padding: 100px 20px;
+  }
+
+  .hero img {
+    width: 140px;
+    height: 140px;
+  }
+
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .hero-connect {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero-resume {
+    margin-left: 0;
+  }
+}
